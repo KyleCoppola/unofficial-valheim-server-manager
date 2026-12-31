@@ -1,0 +1,53 @@
+
+# Runtime data and private test inputs
+Tests/ValheimServerCoreTests/Fixtures/
+*.fwl*
+*.db2*
+*.chunk*
+*.vdf
+*.acf
+*.log
+*.dylib
+*.dll
+*.exe
+*.bat
+*.zip
+*.tar.gz
+**/steamapps/
+**/worlds_local/
+**/backups/
+**/steamcmd*
+**/saves/
+**/__pycache__/
+*.pyc
+config.json
+installation.json
+state.json
+desired.json
+schedule.json
+*.db
+*.db.new
+*.db.old
+
+# Built Mac app
+/dist/
+*.app
+
+# Swift / Xcode
+.build/
+.swiftpm/configuration/user.json
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+.swiftpm/xcode/xcuserdata/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# OS / editor
+.DS_Store
+*.swp
+*~
+
+# Local secrets
+.env
+*.pem
+*.p12
