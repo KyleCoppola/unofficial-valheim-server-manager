@@ -1,0 +1,133 @@
+Unofficial Valheim Server Manager
+Personal and Noncommercial License, version 1.0
+31 December 2026
+
+© 2026 the copyright holders of Unofficial Valheim Server Manager
+Developed by Unofficial Valheim Server Manager contributors
+Published on GitHub by KyleCoppola
+Project contact via GitHub Issues
+https://github.com/KyleCoppola/unofficial-valheim-server-manager/issues
+
+1. Scope and ownership
+
+This is a source-available license for personal, noncommercial use. Each
+copyright holder grants permission only for the material that holder has
+authority to license. In this license, “Software” means the project's
+original code, binaries, artwork, scripts and documentation released under
+these terms, including modifications to that material. The copyright holders
+retain ownership and reserve all other rights.
+
+The Software excludes Valheim, Steam, SteamCMD, game/server binaries,
+third-party libraries, third-party artwork, trademarks, and user worlds,
+configurations, logs, and other user data. Third-party components retain
+their own terms. This license does not override them.
+
+2. Permitted use
+
+Subject to these conditions, you may use, inspect, copy, modify, and fork
+the Software for your own private recreation, personal study, unpaid
+education, and hobby projects. You may run a noncommercial server for
+friends or a private hobby community and distribute permitted copies and
+changes free of charge. You may show your permitted work in a personal
+portfolio, with accurate attribution and no suggestion of official approval.
+
+Informal sharing of actual server expenses among friends, without profit, a
+required access charge, or a hosting business, does not by itself make that
+private activity commercial. This exception grants no rights in the game or
+Steam and does not establish that their terms allow the activity.
+
+3. Restrictions on commercial and enterprise use
+
+This license prohibits commercial and enterprise use. This includes use for
+commercial advantage, business operations, use on behalf of a for-profit
+organization, and use in a commercial product or service. A company may not
+avoid this restriction by offering access free of charge. Personal hobby use
+by an employee, unrelated to their employer's business, remains subject to
+section 2.
+
+Prohibited uses include selling or renting the Software or a modified
+version, charging for downloads or builds, including it in a paid bundle,
+running a commercial hosting or managed service, distributing it with
+advertising, or using it as part of a business’s internal infrastructure. A
+commercial fork is not permitted merely because it has another name or
+because its source is published.
+
+Any exception requires a separate signed agreement with the applicable
+copyright holders. Such an agreement can only cover their own rights. It
+cannot authorize use of Valheim, Steam or another party’s property. You must
+separately obtain every necessary third-party permission. No commercial
+hosting authorization is represented or promised here.
+
+4. Distribution and modifications
+
+For every permitted distribution, include this license, the Use Terms, the
+privacy notice, retained copyright and attribution notices, and any
+applicable third-party notices. Identify modifications, their dates and
+their authors without claiming another person’s work as your own. Make the
+corresponding source of the distributed manager and its modifications
+available to recipients under these same conditions. Do not replace these
+conditions with terms allowing a prohibited use, or add conditions that
+remove the permissions expressly granted here.
+
+This source-sharing obligation concerns the covered manager and changes to
+it, not independent software merely placed beside it or users' data.
+Recipients receive their permissions directly from the relevant rights
+holders. You may add notices for your own contributions. You cannot license
+someone else's contributions commercially without the necessary rights.
+
+5. Independent project and trademarks
+
+The manager is independently developed. It is not an official Valheim or
+Steam product and is not affiliated with, endorsed, sponsored, certified, or
+maintained by Iron Gate, Coffee Stain, Valve, or Apple. Names identify
+compatibility only. Their trademarks and other rights remain with their
+respective owners. No right to use their logos or suggest endorsement is
+granted. A fork must clearly identify its independent and modified status.
+
+AI coding assistants were used along with human direction and testing. That
+does not establish ownership or originality of every element, third-party
+approval, or freedom from defects. This license grants only rights the
+relevant licensor actually holds.
+
+6. No assurance of operation or third-party approval
+
+The Software is experimental and supplied as available, without a promise
+that it is accurate, secure, compatible, continuously available, suitable
+for a purpose, or free of defects. To the extent law permits, all express,
+implied, and statutory warranties are disclaimed, including warranties of
+quality, fitness for a purpose, title, and noninfringement. Updates,
+support, security fixes, account standing, preservation of data, and
+successful backup recovery are not guaranteed. Nothing here binds a game
+publisher, a platform, a store, or a service provider or prevents their
+enforcement.
+
+7. Responsibility and limits
+
+You must independently back up valuable data, verify restores, authorize
+operations on machines and accounts you control, and review applicable
+third-party terms. The accompanying Use Terms describe material risks. These
+responsibilities do not excuse conduct or waive protections that applicable
+law makes nonwaivable.
+
+To the extent legally permitted, the copyright holders and contributors
+disclaim liability arising from the Software or its use or inability to be
+used, including loss or corruption of data, lost progress or profits,
+service interruptions, security incidents, account restrictions, and
+consequential or indirect loss, whatever the legal theory. This provision
+does not exclude or limit liability that cannot lawfully be excluded or
+limited, including any applicable protection concerning fraud, deliberate
+misconduct, gross negligence, death, or personal injury. Mandatory consumer
+and other statutory rights are preserved.
+
+8. Breach, termination, and preserved rights
+
+Permissions for conduct outside this license are not granted. A material
+breach terminates the breaching person's permissions under this license, to
+the extent enforceable, without terminating compliant recipients' rights. No
+term limits exceptions or rights that applicable law preserves, including
+applicable fair-use or interoperability rights. An unenforceable provision
+is limited or severed only as law permits. Other provisions continue.
+
+These terms apply to the version obtained under them. A later release does
+not silently change the license for an earlier version. Applicable mandatory
+law and rights that cannot be waived remain in force.

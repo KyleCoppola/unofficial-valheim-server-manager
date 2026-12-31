@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>UVSM.Core</AssemblyName></PropertyGroup>
+  <ItemGroup><EmbeddedResource Include="WorldKeys.json" LogicalName="WorldKeys.json" /></ItemGroup>
+</Project>

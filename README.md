@@ -1,9 +1,18 @@
 # Unofficial Valheim Server Manager
 
-Run a personal Valheim dedicated server from your Mac. Start and stop the server, see who is online, change world settings, and restore local backups from one window. A menu bar shortcut keeps connection details close at hand.
+Run a personal Valheim dedicated server on Windows or Mac. Start and stop the server, see who is online, change world settings, and restore local backups from one window.
+
+| Platform | Download | Getting started |
+| --- | --- | --- |
+| Windows 11 x64 | [Windows QA 3 prerelease](https://github.com/KyleCoppola/unofficial-valheim-server-manager/releases/tag/v1.0.0-windows.qa.3-review.1) | [Windows setup, backups and build instructions](Windows/README.md) |
+| Apple Silicon, macOS 14 or later | [Mac Beta 1](https://github.com/KyleCoppola/unofficial-valheim-server-manager/releases/tag/v1.0.0-beta.1) | [Mac installation](#install-the-mac-app) |
+
+The Windows app is unsigned and requires the .NET 10 Desktop Runtime (x64). Start with a disposable world and keep independent backups. Both apps require you to supply SteamCMD or an existing server installation separately.
+
+## Mac guide
 
 **Apple Silicon beta · macOS 14 or later**
-The deployment target is macOS 14. Testing so far has been on a newer Apple Silicon Mac. Intel and Windows builds are unavailable.
+The deployment target is macOS 14. Testing so far has been on a newer Apple Silicon Mac. Intel Mac builds are unavailable.
 
 [GitHub Releases](https://github.com/KyleCoppola/unofficial-valheim-server-manager/releases) · [Build from source](#build-from-source) · [License](LICENSE) · [Get help](#removal-and-support)
 

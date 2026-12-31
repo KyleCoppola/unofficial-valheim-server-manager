@@ -1,0 +1,282 @@
+[
+  {
+    "Name": "teleportall",
+    "Title": "All portal items",
+    "Summary": "Lets metals and other normally blocked items go through portals.",
+    "Kind": "toggle",
+    "Group": "Portals & exploration"
+  },
+  {
+    "Name": "noworkbench",
+    "Title": "No workbench radius",
+    "Summary": "Build anywhere without a nearby crafting station.",
+    "Kind": "toggle",
+    "Group": "Building & resources"
+  },
+  {
+    "Name": "deathkeepinventory",
+    "Title": "Keep full inventory",
+    "Summary": "Keep the entire inventory on death. Takes precedence over other item-loss options.",
+    "Kind": "toggle",
+    "Group": "Death & progression"
+  },
+  {
+    "Name": "deathkeepequip",
+    "Title": "Keep equipped items",
+    "Summary": "On death, worn/hotbar gear stays on the character instead of dropping.",
+    "Kind": "toggle",
+    "Group": "Death & progression"
+  },
+  {
+    "Name": "deathdeleteunequipped",
+    "Title": "Delete unequipped items",
+    "Summary": "On death, anything you are not wearing or holding is deleted.",
+    "Kind": "toggle",
+    "Group": "Death & progression"
+  },
+  {
+    "Name": "deathdeleteitems",
+    "Title": "Delete all items",
+    "Summary": "On death, the whole inventory is deleted.",
+    "Kind": "toggle",
+    "Group": "Death & progression"
+  },
+  {
+    "Name": "deathskillsreset",
+    "Title": "Reset skills on death",
+    "Summary": "On death, skills are wiped instead of the usual partial loss.",
+    "Kind": "toggle",
+    "Group": "Death & progression"
+  },
+  {
+    "Name": "dungeonbuild",
+    "Title": "Build in dungeons",
+    "Summary": "Allows building inside crypts, mines, and other dungeon spaces.",
+    "Kind": "toggle",
+    "Group": "Building & resources"
+  },
+  {
+    "Name": "nobuildcost",
+    "Title": "Free building",
+    "Summary": "Building pieces cost no materials.",
+    "Kind": "toggle",
+    "Group": "Building & resources"
+  },
+  {
+    "Name": "nocraftcost",
+    "Title": "Free crafting",
+    "Summary": "Crafting recipes cost no materials.",
+    "Kind": "toggle",
+    "Group": "Building & resources"
+  },
+  {
+    "Name": "nomap",
+    "Title": "No map",
+    "Summary": "Disables the world map and minimap.",
+    "Kind": "toggle",
+    "Group": "Portals & exploration"
+  },
+  {
+    "Name": "noportals",
+    "Title": "No portals",
+    "Summary": "Players cannot place or use portals.",
+    "Kind": "toggle",
+    "Group": "Portals & exploration"
+  },
+  {
+    "Name": "nobossportals",
+    "Title": "No boss portals",
+    "Summary": "Portals cannot be used near bosses. Other portals still work.",
+    "Kind": "toggle",
+    "Group": "Portals & exploration"
+  },
+  {
+    "Name": "passivemobs",
+    "Title": "Passive creatures",
+    "Summary": "Most creatures ignore you until you attack them.",
+    "Kind": "toggle",
+    "Group": "Combat & raids"
+  },
+  {
+    "Name": "playerevents",
+    "Title": "Player-based raids",
+    "Summary": "Raid progress follows the players in the world rather than only boss kills.",
+    "Kind": "toggle",
+    "Group": "Combat & raids"
+  },
+  {
+    "Name": "fire",
+    "Title": "Fire",
+    "Summary": "Enables the fire world modifier (hearths, fire spread, and related rules).",
+    "Kind": "toggle",
+    "Group": "Stamina & survival"
+  },
+  {
+    "Name": "allpiecesunlocked",
+    "Title": "All building pieces",
+    "Summary": "Unlocks every building piece without discovering them.",
+    "Kind": "toggle",
+    "Group": "Building & resources"
+  },
+  {
+    "Name": "allrecipesunlocked",
+    "Title": "All recipes",
+    "Summary": "Unlocks every crafting recipe without discovering them.",
+    "Kind": "toggle",
+    "Group": "Building & resources"
+  },
+  {
+    "Name": "nobuildingfall",
+    "Title": "Protect buildings from wear",
+    "Summary": "Prevents accumulated environmental wear damage to building pieces, including snow and other weather damage.",
+    "Kind": "toggle",
+    "Group": "Building & resources"
+  },
+  {
+    "Name": "nopseudodrops",
+    "Title": "Disable pseudo-random loot",
+    "Summary": "Disables the pseudo-random creature-drop path. Changes loot randomization rather than the resource multiplier.",
+    "Kind": "toggle",
+    "Group": "Building & resources"
+  },
+  {
+    "Name": "noheavysnow",
+    "Title": "Disable heavy-snow damage",
+    "Summary": "Disables heavy-snow wear damage to buildings.",
+    "Kind": "toggle",
+    "Group": "Building & resources"
+  },
+  {
+    "Name": "allheavysnow",
+    "Title": "Heavy-snow damage for all pieces",
+    "Summary": "Applies heavy-snow wear damage even to normally snow-immune building pieces.",
+    "Kind": "toggle",
+    "Group": "Building & resources"
+  },
+  {
+    "Name": "worldlevel",
+    "Title": "World level",
+    "Summary": "Advanced world-level setting used by the game's scaling and tool-tier rules. This is an integer, not a percentage.",
+    "Kind": "integer",
+    "Group": "Advanced: world level"
+  },
+  {
+    "Name": "worldlevellockedtools",
+    "Title": "World-level tool restrictions",
+    "Summary": "Enables the world-level tool-tier checks. Used together with World level.",
+    "Kind": "toggle",
+    "Group": "Advanced: world level"
+  },
+  {
+    "Name": "playerdamage",
+    "Title": "Player damage",
+    "Summary": "How hard players hit. 100% is normal, 150% is +50% outgoing damage.",
+    "Kind": "percent",
+    "Group": "Combat & raids"
+  },
+  {
+    "Name": "enemydamage",
+    "Title": "Enemy damage",
+    "Summary": "How hard enemies hit. 50% is very easy, 200% is very hard.",
+    "Kind": "percent",
+    "Group": "Combat & raids"
+  },
+  {
+    "Name": "enemyleveluprate",
+    "Title": "Starred enemy rate",
+    "Summary": "Chance of 1★/2★ creatures. 100% is normal, 200% roughly doubles stars.",
+    "Kind": "percent",
+    "Group": "Combat & raids"
+  },
+  {
+    "Name": "enemyspeedsize",
+    "Title": "Enemy speed and size",
+    "Summary": "Creature movement speed and size. 100% is vanilla. This does not change how fast you swing.",
+    "Kind": "percent",
+    "Group": "Combat & raids"
+  },
+  {
+    "Name": "resourcerate",
+    "Title": "Resource drops",
+    "Summary": "Multiplies eligible resource and loot drops. 100% is vanilla; 200% is twice the eligible amount.",
+    "Kind": "percent",
+    "Group": "Building & resources"
+  },
+  {
+    "Name": "staminarate",
+    "Title": "Stamina use",
+    "Summary": "Stamina consumed by actions. 100% is vanilla, 25% is a quarter of that, and 0% disables this drain.",
+    "Kind": "percent",
+    "Group": "Stamina & survival"
+  },
+  {
+    "Name": "movestaminarate",
+    "Title": "Move stamina use",
+    "Summary": "Cost of running, jumping, and swimming only. 100% is vanilla, 25% is a quarter, 0% is no drain.",
+    "Kind": "percent",
+    "Group": "Stamina & survival"
+  },
+  {
+    "Name": "staminaregenrate",
+    "Title": "Stamina regen",
+    "Summary": "How fast stamina refills after the 1-second pause. 100% is vanilla, 350% is 3.5×. Cold, wet, and not being Rested still slow it down.",
+    "Kind": "percent",
+    "Group": "Stamina & survival"
+  },
+  {
+    "Name": "skillreductionrate",
+    "Title": "Skill loss on death",
+    "Summary": "How much skill is lost when you die. 0% keeps skills, 100% is vanilla.",
+    "Kind": "percent",
+    "Group": "Death & progression"
+  },
+  {
+    "Name": "skillgainrate",
+    "Title": "Skill gain",
+    "Summary": "How fast skills increase from use. 200% is twice as fast, 100% is vanilla.",
+    "Kind": "percent",
+    "Group": "Death & progression"
+  },
+  {
+    "Name": "eitrrate",
+    "Title": "Eitr use",
+    "Summary": "Multiplies eitr use. 100% is vanilla.",
+    "Kind": "percent",
+    "Group": "Stamina & survival"
+  },
+  {
+    "Name": "durabilityrate",
+    "Title": "Durability use",
+    "Summary": "Multiplies durability use. 100% is vanilla.",
+    "Kind": "percent",
+    "Group": "Stamina & survival"
+  },
+  {
+    "Name": "foodrate",
+    "Title": "Food rate",
+    "Summary": "Multiplies the food rate. 100% is vanilla.",
+    "Kind": "percent",
+    "Group": "Stamina & survival"
+  },
+  {
+    "Name": "adrenalinerate",
+    "Title": "Adrenaline rate",
+    "Summary": "Multiplies the adrenaline rate. 100% is vanilla.",
+    "Kind": "percent",
+    "Group": "Stamina & survival"
+  },
+  {
+    "Name": "carryweightrate",
+    "Title": "Carry weight",
+    "Summary": "Multiplies carry weight. 100% is vanilla.",
+    "Kind": "percent",
+    "Group": "Stamina & survival"
+  },
+  {
+    "Name": "eventrate",
+    "Title": "Raid frequency",
+    "Summary": "Lower means more raids (shorter wait and higher chance). 50% is about twice as often.",
+    "Kind": "percent",
+    "Group": "Combat & raids"
+  }
+]

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>UVSM</AssemblyName>
+    <ApplicationIcon>UVSM.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Core/Core.csproj" />
+    <Resource Include="UVSM.ico" />
+    <InternalsVisibleTo Include="UVSM.WindowsSmoke" />
+    <Content Include="../LICENSE;../docs/USE_TERMS.md;../docs/PRIVACY_AND_THIRD_PARTIES.md;../docs/COMPONENTS.md;../docs/DOTNET-HOST-LICENSE.txt;../docs/DOTNET-THIRD-PARTY-NOTICES.txt;../README.md" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <EmbeddedResource Include="../LICENSE;../docs/USE_TERMS.md;../docs/PRIVACY_AND_THIRD_PARTIES.md" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>
